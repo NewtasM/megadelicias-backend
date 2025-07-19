@@ -14,9 +14,9 @@ const sql = require('mssql');
     }
 };*/
 const config = {
-    user: 'sa',
-     password: 'admin',
-      server: 'DESKTOP-G4U7372',
+    user: 'admin',
+     password: 'Newtas2000',
+      server: 'NEWTAS',
         database: 'MegadeliciasDB', 
       options: {
        encrypt: false,
